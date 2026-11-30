@@ -61,11 +61,11 @@ const products = [
   },
   {
     id: 7,
-    name: "High performance headphones with Noise cancellation",
+    name: "Plush: Soft, thick, and comfortable.",
     category: "Electronics",
     price: 150,
     oldPrice: 180,
-    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZcl_dz9q0iXSMYR4kgp53LYxE7esv8QaMWjDztvemWg&s=10",
     label: "30% off",
   },
   {
@@ -150,16 +150,15 @@ function App() {
   }
 
   return (
-    <div className={`min-h-screen transition-colors duration-300 ${
-      darkMode
+    <div className={`min-h-screen transition-colors duration-300 ${darkMode
         ? "bg-gray-900 text-white"
         : "bg-white text-gray-900"
-    }`}>
+      }`}>
 
-     
+
       <nav className="flex items-center justify-between px-2 md:px-8 py-2 border-b">
 
-        
+
         <div className="flex items-center gap-2">
           <div className="w-10 h-10 rounded-full bg-green-500 flex items-center justify-center text-white text-2xl font-bold">
             S
@@ -168,15 +167,15 @@ function App() {
           <h1 className="text-2xl font-bold">SAMZ & Francine</h1>
         </div>
 
-        
+
         <div className="hidden md:flex items-center gap-8">
-         
+
           <a href="#" className="hover:text-green-500">Pages⌄</a>
           <a href="#" className="hover:text-green-500">Portfolio⌄</a>
           <a href="#" className="hover:text-green-500">Contact </a>
         </div>
 
-      
+
         <div className="flex items-center gap-3 md:gap-5">
 
           <button
@@ -218,12 +217,12 @@ function App() {
           Search items
         </h1>
 
-        
+
         <div className="grid grid-cols-1 lg:grid-cols-[295px_minmax(0,1fr)] gap-8">
 
           <aside className="space-y-4">
 
-            
+
             <details className="border border-gray-300 rounded-md p-4">
               <summary className="font-semibold text-xl cursor-pointer">
                 Availability
@@ -269,7 +268,7 @@ function App() {
               </div>
             </details>
 
-            
+
             <details className="border border-gray-300 rounded-md p-4">
               <summary className="font-semibold text-xl cursor-pointer">
                 Price
@@ -316,7 +315,7 @@ function App() {
               </div>
             </details>
 
-            
+
             <div className="flex items-center justify-between pt-5">
 
               <button
@@ -338,10 +337,10 @@ function App() {
             </div>
           </aside>
 
-         
+
           <section className="min-w-0">
 
-           
+
             <div className="flex flex-col md:flex-row justify-between gap-4 mb-6">
 
               <div className="flex items-center border border-gray-300 rounded-md px-4 h-11 md:w-[440px]">
@@ -375,7 +374,7 @@ function App() {
                   className="border border-gray-300 rounded-md p-2 hover:shadow-lg transition"
                 >
 
-                  
+
                   <div className="relative bg-gray-100 rounded-md h-60 overflow-hidden">
 
                     <img
@@ -385,16 +384,15 @@ function App() {
                     />
 
                     {product.label && (
-                      <span className={`absolute top-2 left-2 text-white text-xs px-2 py-1 rounded ${
-                        product.label === "Featured"
+                      <span className={`absolute top-2 left-2 text-white text-xs px-2 py-1 rounded ${product.label === "Featured"
                           ? "bg-gray-800"
                           : "bg-red-500"
-                      }`}>
+                        }`}>
                         {product.label}
                       </span>
                     )}
 
-                    
+
                     <button
                       onClick={() => toggleFavorite(product.id)}
                       className="absolute top-2 right-2 bg-white rounded-full w-10 h-10 shadow"
@@ -410,7 +408,7 @@ function App() {
 
                   </div>
 
-                  
+
                   <div className="p-3">
 
                     <h2 className="font-bold text-lg leading-6 min-h-12">
@@ -421,7 +419,7 @@ function App() {
                       ★ ★ ★ ★ ☆
                     </div>
 
-                    
+
                     <div className="flex justify-between items-center mt-5">
 
                       <div className="flex gap-2 items-center">
@@ -456,7 +454,7 @@ function App() {
               </p>
             )}
 
-           
+
             <div
               className="mt-10 rounded-lg min-h-48 bg-cover bg-center flex items-center px-6 md:px-14 text-white"
               style={{
@@ -473,17 +471,219 @@ function App() {
                 <button className="bg-white text-gray-900 px-5 py-3 rounded-md mt-5 hover:bg-green-500 hover:text-white">
                   Shop now
                 </button>
-              </div>
 
+              </div>
             </div>
+
+
+            <section
+              id="contact"
+              className="bg-gray-100 text-gray-900 py-20 px-6 scroll-mt-10"
+            >
+              <div className="max-w-2xl mx-auto">
+
+                <h1 className="text-4xl font-bold text-center mb-4">
+                  Contact Us
+                </h1>
+
+                <p className="text-center text-gray-600 mb-8">
+                  Have a question? Send us a message.
+                </p>
+
+                <form className="space-y-5">
+
+                  <input
+                    type="text"
+                    placeholder="Your Name"
+                    className="w-full border p-4 rounded-lg"
+                  />
+
+                  <input
+                    type="email"
+                    placeholder="Your Email"
+                    className="w-full border p-4 rounded-lg"
+                  />
+
+                  <textarea
+                    placeholder="Your Message"
+                    rows="5"
+                    className="w-full border p-4 rounded-lg"
+                  />
+
+                  <button
+                    type="button"
+                    className="bg-black text-white px-8 py-3 rounded-lg hover:bg-green-500"
+                  >
+                    Send Message
+                  </button>
+
+                </form>
+              </div>
+            </section>
+
+
+            <footer className="bg-[#202124] text-gray-300 px-6 md:px-12 pt-16 pb-6">
+
+              <div className="max-w-7xl mx-auto">
+
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+
+
+                  <div>
+                    <h2 className="text-white text-lg font-bold mb-6">
+                      Quick links
+                    </h2>
+
+                    <ul className="space-y-3 text-sm">
+                      <li><a href="#about" className="hover:text-green-500">About us</a></li>
+                      <li><a href="#contact" className="hover:text-green-500">Contact us</a></li>
+                      <li><a href="#career" className="hover:text-green-500">Career <span className="bg-red-500 text-white text-xs px-2 py-1 rounded ml-2">Not job</span></a></li>
+                      <li><a href="#career" className="hover:text-green-500">Career detail</a></li>
+                      <li><a href="#partner" className="hover:text-green-500">Become a partner</a></li>
+                      <li><a href="#signin" className="hover:text-green-500">Sign in</a></li>
+                      <li><a href="#signup" className="hover:text-green-500">Sign up</a></li>
+                    </ul>
+                  </div>
+
+
+                  <div>
+                    <h2 className="text-white text-lg font-bold mb-6">
+                      Community
+                    </h2>
+
+                    <ul className="space-y-3 text-sm">
+                      <li><a href="#documents" className="hover:text-green-500">Documents</a></li>
+                      <li><a href="#supports" className="hover:text-green-500">Supports ↗</a></li>
+                      <li><a href="#faqs" className="hover:text-green-500">Faqs</a></li>
+                      <li><a href="#privacy" className="hover:text-green-500">Privacy Policy</a></li>
+                      <li><a href="#news" className="hover:text-green-500">News and blogs</a></li>
+                      <li><a href="#terms" className="hover:text-green-500">Terms & condition</a></li>
+                    </ul>
+                  </div>
+
+
+                  <div>
+                    <h2 className="text-white text-lg font-bold mb-6">
+                      Contact details
+                    </h2>
+
+                    <ul className="space-y-4 text-sm">
+
+                      <li className="flex gap-3">
+                        <span className="text-green-500 text-lg">📍</span>
+                        <span>
+                          Rwanda,Karongi,Rwankuba
+                        </span>
+                      </li>
+
+                      <li className="flex gap-3">
+                        <span className="text-green-500">☎</span>
+                        <span>(+250) 793501989</span>
+                      </li>
+
+                      <li className="flex gap-3">
+                        <span className="text-green-500">✉</span>
+                        <span>sndayambaje1@gmail.com</span>
+                      </li>
+
+                      <li className="flex gap-3">
+                        <span className="text-green-500 text-lg">◷</span>
+                        <span>
+                          Mon - Fri: 09:00 - 21:00
+                          <br />
+                          Sat - Sun: Closed
+                        </span>
+                      </li>
+
+                    </ul>
+                  </div>
+
+
+                  <div>
+                    <h2 className="text-white text-lg font-bold mb-6">
+                      App available on
+                    </h2>
+
+                    <div className="flex flex-wrap gap-2">
+
+                      <a href="#" className="bg-black text-white px-3 py-2 rounded-md flex items-center gap-2">
+                        <span className="text-2xl">▶</span>
+                        <span className="text-xs">
+                          GET IT ON
+                          <br />
+                          <strong className="text-base">Google Play</strong>
+                        </span>
+                      </a>
+
+                      <a href="#" className="bg-black text-white px-3 py-2 rounded-md flex items-center gap-2">
+                        <span className="text-2xl">●</span>
+                        <span className="text-xs">
+                          Download on the
+                          <br />
+                          <strong className="text-base">App Store</strong>
+                        </span>
+                      </a>
+
+                    </div>
+
+                    <h2 className="text-white text-lg font-bold mt-10 mb-6">
+                      Follow on
+                    </h2>
+
+                    <div className="flex gap-3">
+
+                      <a href="#" className="bg-blue-600 p-2 rounded text-white">f</a>
+                      <a href="#" className="bg-pink-600 p-2 rounded text-white">◎</a>
+
+                      <a href="#" className="bg-blue-700 p-2 rounded text-white">in</a>
+                      <a href="#" className="bg-red-600 p-2 rounded text-white">▶</a>
+
+                    </div>
+                  </div>
+
+                </div>
+
+
+                <div className="border-t border-gray-700 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-5">
+
+                  <h1 className="text-white text-3xl font-bold flex items-center gap-2">
+                    <span className="bg-green-500 rounded-full w-10 h-10 flex items-center justify-center text-xl">
+                      S
+                    </span>
+                    SAMZ
+                  </h1>
+
+                  <p className="text-sm text-center">
+                    Copyrights ©2024 SAMZ. Build by StackBros.
+                  </p>
+
+                </div>
+
+
+                <button
+                  onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+                  className="fixed bottom-7 right-7 bg-green-500 hover:bg-green-600 text-white w-12 h-12 rounded-md text-2xl"
+                >
+                  ↑
+                </button>
+
+              </div>
+            </footer>
+
+
+
+
+
+
 
           </section>
         </div>
       </main>
     </div>
-  
 
-  
+
+
   );
 }
 
